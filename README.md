@@ -1,2 +1,19 @@
-# threat-intelligence-aggregator
-A Python-based Threat Intelligence Aggregator that collects, normalizes, and correlates IOCs from multiple sources (TXT, JSON, and OSINT feeds) to generate risk-scored insights, automated blocklists, and actionable threat reports.
+# Threat Intelligence Aggregator
+
+A Python-based tool that collects, processes, and correlates threat intelligence data from multiple sources.
+
+## Features
+- Multi-source ingestion (TXT, JSON, URL)
+- IOC classification (IP, Domain, URL)
+- Risk scoring
+- Blocklist generation
+- Reporting system
+
+## Technologies
+- Python
+- Requests
+- JSON
+
+## Output
+- Blocklists
+- Threat report
