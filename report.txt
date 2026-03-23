@@ -1,0 +1,5 @@
+Threat Intelligence Report
+Total IOCs: 204119
+High Risk: 0
+Medium Risk: 1
+Low Risk: 204118
